@@ -61,8 +61,8 @@ function LoginPage() {
 
   return (
     <div className="flex flex-col w-90 mx-auto p-10 rounded-2xl  bg-white my-10 items-center">
-      <h2 className="font-bold m-3">Welcome</h2>
-      <h3>ล็อกอินเพื่อเข้าสู่ระบบ Frontend Dev</h3>
+      <p className="font-bold m-3 text-3xl">Welcome</p>
+      <p>ล็อกอินเพื่อเข้าสู่ระบบ Frontend Dev</p>
       <form className=" flex flex-col gap-3 mt-10 " onSubmit={hdlLogin}>
         <input
           className="border rounded-md px-2 py-1 text-md"
@@ -82,9 +82,9 @@ function LoginPage() {
           LOG IN
         </button>
       </form>
-      <div>
-        <h6>Donn't have an account? </h6>
-        <NavLink>Register</NavLink>
+      <div className="text-sm flex mt-2">
+        <p >Don't have an account?  </p>
+        <NavLink to='/register' className='text-blue-400'>Register</NavLink>
       </div>
     </div>
   );

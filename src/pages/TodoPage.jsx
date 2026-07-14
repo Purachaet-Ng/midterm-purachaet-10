@@ -69,7 +69,7 @@ function TodoPage() {
 
       <hr className="my-5 text-gray-300" />
       <div className="pb-5">
-        {todosList?.map((el) => (
+        {todosList.sort((a,b)=>a.id-b.id)?.map((el) => (
           <TodoList todos={el} key={el.id} />
         ))}
         {/* <TodoList todos={todosList[0]}/> */}
